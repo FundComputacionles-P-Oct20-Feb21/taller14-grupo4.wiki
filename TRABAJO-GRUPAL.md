@@ -2,3 +2,5 @@
 
 ![imagen 2](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo4/main/fullsizeoutput_b6.jpeg)
 
+![imagen 3](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo4/main/fullsizeoutput_b7.jpeg)
+
