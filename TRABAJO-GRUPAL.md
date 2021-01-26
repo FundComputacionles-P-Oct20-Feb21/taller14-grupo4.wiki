@@ -1,9 +1,8 @@
 ![imagen 1](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo4/main/fullsizeoutput_b5.jpeg)
 
 ![imagen 2](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo4/main/fullsizeoutput_b6.jpeg)
-
 ![imagen 3](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo4/main/fullsizeoutput_b7.jpeg)
-
 ![imagen 4](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo4/main/fullsizeoutput_b8.jpeg)
+![imagen 5](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo4/main/fullsizeoutput_b9.jpeg)
 
 
