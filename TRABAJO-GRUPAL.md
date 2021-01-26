@@ -5,5 +5,6 @@
 ![imagen 4](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo4/main/fullsizeoutput_b8.jpeg)
 ![imagen 5](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo4/main/fullsizeoutput_b9.jpeg)
 ![imagen 6](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo4/main/fullsizeoutput_ba.jpeg)
+![imagen 7](https://raw.githubusercontent.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo4/main/fullsizeoutput_bb.jpeg)
 
 
