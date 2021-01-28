@@ -63,9 +63,9 @@ Las apps webs cargan todo su contenido a la web a través de servidores externos
 
 
 ## Referencias Bibliográficas``
-https://www.solbyte.com/blog/2014/07/21/tipos-de-aplicaciones-moviles-nativas-webs-hibridas/
-http://sedici.unlp.edu.ar/bitstream/handle/10915/32397/Documento_completo.pdf?sequence=1&isAllowed=y
-https://creatuaplicacion.com/tipos-aplicaciones-moviles-existen/
-https://www.adapptative.com/movil/tipos-de-aplicaciones-moviles-o-apps/
+* https://www.solbyte.com/blog/2014/07/21/tipos-de-aplicaciones-moviles-nativas-webs-hibridas/
+* http://sedici.unlp.edu.ar/bitstream/handle/10915/32397/Documento_completo.pdf?sequence=1&isAllowed=y
+* https://creatuaplicacion.com/tipos-aplicaciones-moviles-existen/
+* https://www.adapptative.com/movil/tipos-de-aplicaciones-moviles-o-apps/
 
 # GRACIAS POR SU ATENCIÓN
