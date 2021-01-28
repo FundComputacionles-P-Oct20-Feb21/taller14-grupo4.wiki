@@ -2,15 +2,15 @@
 ## APPS NATIVAS
 * Requieren de un lenguaje exclusivo de cada sistema operativo para funcionar y trabajar.
 
-* La plataforma Apple iOS  se requiere contar con una Apple Mac corriendo OS X con Xcode instalado. El lenguaje de programación principal es Objective C. 
+* La plataforma Apple iOS  se requiere contar con una Apple Mac corriendo OS X con Xcode instalado. El lenguaje de programación principal es Objective C. 
 
-* El desarrollo de aplicaciones para la plataforma Android requiere disponer de un JDK y su entorno de programación, conocido como Android SDK.
+* El desarrollo de aplicaciones para la plataforma Android requiere disponer de un JDK y su entorno de programación, conocido como Android SDK.
 > ![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo4/blob/main/Captura%20de%20pantalla%202021-01-28%20123909.png)
 
 ### Ventajas
-* Interactua con todas las capacidades del dispositivo (cámara, GPS, acelerómetro, agenda, entre otras). 
+* Interactua con todas las capacidades del dispositivo (cámara, GPS, acelerómetro, agenda, entre otras). 
 * No es necesario poseer acceso a internet. 
-* Su ejecución es rápida, puede ejecutarse en modo background y notificar al usuario cuando ocurra un evento que necesite su atención.
+* Su ejecución es rápida, puede ejecutarse en modo background y notificar al usuario cuando ocurra un evento que necesite su atención.
 > ![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo4/blob/main/Captura%20de%20pantalla%202021-01-28%20123937.png)
 
 ### Desventajas
@@ -44,12 +44,12 @@ La misma se encuentra disponible para cualquier dispositivo móvil que cuente co
 Las apps webs cargan todo su contenido a la web a través de servidores externos y estos pueden ser usados para hacer que la app funcione en los teléfonos inteligentes.
 
 ### Ventajas
-* Los dispositivos no necesitan la instalación de ningún componente en particular, ni la aprobación de algún fabricante para que las aplicaciones sean 
+* Los dispositivos no necesitan la instalación de ningún componente en particular, ni la aprobación de algún fabricante para que las aplicaciones sean 
   publicadas y utilizadas.
 * Los gastos y costos disminuyen considerablemente en comparación a una app nativa Debido a que no necesitas adaptar el lenguaje a los distintos 
   dispositivos y plataformas. 
 * Requiere acceso a internet. 
-* La principal ventaja de este tipo de aplicación es su independencia de la plataforma. No necesita adecuarse a ningún entorno operativo.
+* La principal ventaja de este tipo de aplicación es su independencia de la plataforma. No necesita adecuarse a ningún entorno operativo.
 
 > ![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo4/blob/main/Captura%20de%20pantalla%202021-01-28%20124227.png)
 
